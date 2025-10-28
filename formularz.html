@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejestracja użytkownika</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<p class="text-center text-muted">Maciej Tokarz, klasa 3TP2, 23.10.2025</p>
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Logowanie</h2>
+    <form action="odbior_danych.php" method="POST">
+        <div class="row justify-content-center">
+            <div class="col-lg-11">
+                <div class="row">
+
+
+                    <div class="col-md-3">
+                        <div class="mb-4">
+                            <label for="imieInput" class="form-label">Imię</label>
+                            <input type="text" class="form-control" id="imieInput" name="imię" placeholder="wpisz imię">
+                        </div>
+                        <div class="mb-4">
+                            <label for="nazwiskoInput" class="form-label">Nazwisko</label>
+                            <input class="form-control" type="text" id="nazwiskoInput" name="nazwisko" placeholder="wpisz nazwisko">
+                        </div>
+                        <div class="mb-4"><label class="form-label">Typ budowli na fundamencie:</label>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="budynek_murowany" id="c7"><label class="form-check-label" for="c7">budynek murowany</label></div>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="budynek_szkieletowy" id="c8"><label class="form-check-label" for="c8">budynek szkieletowy</label></div>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="hala_magazynowa" id="c9"><label class="form-check-label" for="c9">hala magazynowa</label></div>
+                        </div>
+                        <div class="mb-4"><div class="form-check pt-2"><input class="form-check-input" type="checkbox" name="akceptacja_materialow" id="c10"><label class="form-check-label" for="c10">Akceptacja materiałów reklamowych</label></div></div>
+                    </div>
+
+
+                    <div class="col-md-6">
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3"><label for="miejscowoscInput" class="form-label">Miejscowość inwestycji</label><input type="text" class="form-control" id="miejscowoscInput" name="miejscowość" placeholder="miejscowość"></div>
+                            <div class="col-md-6 mb-3"><label for="iloscDniInput" class="form-label">Ilość dni</label><input type="number" class="form-control" id="iloscDniInput" name="ilosc_dni" min="0" step="1" placeholder="np. 5"></div>
+                            <div class="col-md-6 mb-3"><label for="powierzchniaInput" class="form-label">Orientacyjna powierzchnia</label><input type="number" class="form-control" id="powierzchniaInput" name="powierzchnia" min="0" step="0.1" placeholder="np. 120"></div>
+                            <div class="col-md-6 mb-3"><label for="dateInput" class="form-label">Początek inwestycji</label><input type="date" class="form-control" id="dateInput" name="start_inwestycji"></div>
+                            <div class="col-md-6 mb-3">
+                                <label for="wojewodztwoInput" class="form-label">Województwo</label>
+                                <select class="form-select" id="wojewodztwoInput" name="wojewodztwo">
+                                    <option value="" selected disabled>Wybierz...</option>
+                                    <option value="dolnośląskie">dolnośląskie</option>
+                                    <option value="kujawsko-pomorskie">kujawsko-pomorskie</option>
+                                    <option value="lubelskie">lubelskie</option>
+                                    <option value="lubuskie">lubuskie</option>
+                                    <option value="łódzkie">łódzkie</option>
+                                    <option value="małopolskie">małopolskie</option>
+                                    <option value="mazowieckie">mazowieckie</option>
+                                    <option value="opolskie">opolskie</option>
+                                    <option value="podkarpackie">podkarpackie</option>
+                                    <option value="pomorskie">pomorskie</option>
+                                    <option value="śląskie">śląskie</option>
+                                    <option value="świętokrzyskie">świętokrzyskie</option>
+                                    <option value="warmińsko-mazurskie">warmińsko-mazurskie</option>
+                                    <option value="wielkopolskie">wielkopolskie</option>
+                                    <option value="zachodniopomorskie">zachodniopomorskie</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Grubość ocieplenia</label>
+                                <div class="d-flex flex-wrap">
+                                    <div class="form-check me-3"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r0" value="brak"><label class="form-check-label" for="r0">brak</label></div>
+                                    <div class="form-check me-3"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r5" value="5cm"><label class="form-check-label" for="r5">5cm</label></div>
+                                    <div class="form-check me-3"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r10" value="10cm"><label class="form-check-label" for="r10">10cm</label></div>
+                                    <div class="form-check me-3"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r15" value="15cm"><label class="form-check-label" for="r15">15cm</label></div>
+                                    <div class="form-check me-3"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r20" value="20cm"><label class="form-check-label" for="r20">20cm</label></div>
+                                    <div class="form-check me-3"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r25" value="25cm"><label class="form-check-label" for="r25">25cm</label></div>
+                                    <div class="form-check me-3"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r30" value="30cm"><label class="form-check-label" for="r30">30cm</label></div>
+                                    <div class="form-check"><input class="form-check-input" type="radio" name="grubosc_ocieplenia" id="r_wiecej" value="wiecej"><label class="form-check-label" for="r_wiecej">więcej</label></div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="mt-4">
+                             <div class="mb-3">
+                                <label for="wiadomoscWykonawcy" class="form-label">Wiadomość dla wykonawcy</label>
+                                <textarea class="form-control" id="wiadomoscWykonawcy" name="wiadomosc" rows="3" placeholder="Wpisz wiadomość..."></textarea>
+                            </div>
+                            <div class="row g-3">
+                                <div class="col-md-6"><button type="reset" class="btn btn-outline-secondary w-100">Wyczyść dane</button></div>
+                                <div class="col-md-6"><button type="submit" class="btn btn-primary w-100">Wyślij formularz</button></div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-3">
+                        <div class="mb-4"><label for="telefonInput" class="form-label">Numer telefonu</label><input type="tel" class="form-control" id="telefonInput" name="telefon" placeholder="wpisz numer"></div>
+                        <div class="mb-4">
+                            <label for="emailInput" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="emailInput" name="email" placeholder="wpisz@email">
+                        </div>
+                        <div class="mb-4"><label class="form-label">Dodatkowe opcje:</label>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="plyta_grzewcza" id="c1"><label class="form-check-label" for="c1">płyta grzewcza (z podłogówką)</label></div>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="projekt_wlasny" id="c2"><label class="form-check-label" for="c2">projekt własny</label></div>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="zakwaterowanie_ekipa" id="c3"><label class="form-check-label" for="c3">zakwaterowanie dla ekipy</label></div>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="pochyla_dzialka" id="c4"><label class="form-check-label" for="c4">pochyła działka</label></div>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="badania_geologiczne" id="c5"><label class="form-check-label" for="c5">badania geologiczne</label></div>
+                            <div class="form-check"><input class="form-check-input" type="checkbox" name="nietypowa_konstrukcja" id="c6"><label class="form-check-label" for="c6">nietypowa konstrukcja</label></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
